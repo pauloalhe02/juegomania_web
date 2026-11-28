@@ -1,0 +1,118 @@
+body {
+  background-color: #1a1a2e;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+main {
+  padding: 20px;
+}
+
+h2 {
+  color: #7fff00;
+}
+
+header {
+  background-color: #6a0dad;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  background-color: rgb(0, 0, 1);
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+}
+
+nav a:hover {
+    color: #1eff00;
+}
+
+nav a.activo {
+  color: #1eff00;
+}
+
+.bienvenida {
+  text-align: center;
+}
+
+.servicio {
+  background-color: #2e2e4d;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.destacado {
+  display: inline-block;
+  width: 250px;
+  margin: 10px;
+}
+
+.destacado img {
+  width: 100%;
+}
+
+.catalogo {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.tarjeta-juego {
+  background-color: #2e2e4d;
+  padding: 10px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+
+
+.tarjeta-juego img {
+  width: 50%;
+}
+
+.precio {
+  color: #7fff00;
+  font-weight: bold;
+}
+
+button {
+  background-color: #6a0dad;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #7fff00;
+  color: black;
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+}
+
+form input,
+form textarea {
+  width: 300px;
+}
+.genero{
+  margin: 10px;
+}
+
+
+footer {
+  background-color: black;
+  text-align: center;
+  padding: 10px;
+}
